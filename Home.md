@@ -176,9 +176,19 @@ Utilizamos a Ferramenta Specflow que adapta o Cucumber do java para o C#. Este f
 O grupo deve apresentar a evolução da qualidade dos itens ao longo das entregas, ou seja, em outras palavras, o grupo deve apresentar o histórico de evolução da qualidade dos artefatos de software e discursar o motivo da evolução.
 
 # Diário de Bordo
+Semana 1
+A priori veio a decisão de qual produto iriamos desenvolver, gostaria de ter pegado o sistema relacionado ao surf porém como não poderia me dedicar totalmente ao projeto devido a trabalho e o mesmo contém um cliente real não que o nosso também não tenho que no caso é o Pai do Wagner que faz parte do grupo mas isso traz uma certa maleabilidade então decidimos desenvolver um sistema de cadastro de clientes, produtos e relatório de vendas para Herbalife.
 
-o grupo deve apresentar semanalmente um relato da atividade do grupo. O relato pode conter qualquer tipo de informação (fotos, vídeos) que possam auxiliar no entendimento das atividades do grupo. 
+Semana 2
+Foi o levantamento de requisito realizado pelo Wagner em que o mesmo questionou ao seu pai o que o mesmo deseja que o sistema realiza-se. Devido a pouca experiencia do seu Pai tomamos praticamente todas as decisões de como vai ser o sistema.
 
-OBS: organize o diário para que não se misture com a documentação. de preferência, coloque-o em outra página.
+Semana 3
+Decidimos que iriamos implementar na linguagem C# pois Wagner tem uma experiencia pois trabalha com essa tecnologia e a mesma é semelhante a Java linguagem em que o Augusto também tem experiencia. Começamos a desenvolver o crude e pensar nas regras de negócio do sistema.
 
-**FORMATACAO NO GIT:** https://help.github.com/articles/basic-writing-and-formatting-syntax/
+Semana 4
+Começamos a desenvolver o cadastro de clientes...
+
+
+Semana 5
+
+Semana 6 
