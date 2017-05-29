@@ -13,15 +13,21 @@ Trabalho desenvolvido durante as disciplinas de:
 #Gerência de Requisitos
 
 ## 1	Motivação e Propósito do Sistema 
-escrever os motivos, necessidades e benefícios do projeto.
+Trabalhando com a venda de produtos Herbalife com um número elevado de fluxos de entrada de saídas de produtos através das vendas realizadas o cliente tem a dificuldade de organizar todos seus clientes, produtos Herbalife e as vendas realizadas.
+Nosso produto consiste em oferecer a automação com cadastro e controle de seus clientes, produtos em que a Herbalife oferece e as vendas realizadas para seu controle financeiro. 
+Nosso produto pode ser expansível para possível geração de relatórios de vendas. Como por exemplo um relatório dos produtos mais vendidos em um determinado mês.
 
-Controle de cliente, produtos e vendas da Herbalife. Com possíveis relatórios de finanças.
 
 ## 2	Personas
-Representante de Herbalife sem automatização de controle de clientes, produtos e vendas.
+
+Pai do Wagner - Representante de Herbalife com uma quantidade razoável de clientes assim ele decidiu automatizar seu controle de clientes, produtos e vendas. Pai do Wagner futuramente pode necessitar de um relatório referente as suas vendas para identificar produtos mais vendidos ou clientes que mais compram.
 
 ## 3	Minimundo 
-O sistema HerbSys deve cadastrar o seus clientes da Herbalife persistindo seu cpf(ID), nome, endereço(CEP,Rua,Bairro,Cidade) e telefone. O sistema também deverá cadastras seus produtos persistindo seu nome, valor de custo e valor de venda. O sistema deverá cadastrar as vendas realizadas persistindo o cliente que efetuou a compra, os produtos vendidos e seus valores.
+
+Um representante de vendas Herbalife deseja ter um sistema para gerenciar seu negócio. O sistema deve permitir que o seu usuário cadastre, visualize, altere e remova o seus clientes Herbalife no banco de dados. De seus Clientes cadastrados deseja-se saber: CPF/CNPJ(ID), nome, endereço(CEP,Rua,Bairro,Cidade) e telefone. 
+O sistema também deverá permitir que o seu usuário cadastre, visualize, altere e remova o seus produtos Herbalife no banco de dados. De seus Produtos cadastrados deseja-se saber: Nome, valor de custo e valor de venda. 
+O sistema também deverá permitir que o seu usuário cadastre, visualize, altere e remova as vendas realizadas no banco de dados. De suas Vendas cadastradas deseja-se saber:Cliente, Produtos e Valor total.
+O sistema também deverá permitir que o seu usuário gere relatórios estatísticos referentes a venda e tenha opção de imprimi-los. Dos relatórios gerados deseja-se saber: Período, Clientes e Produtos.
 
 ## 4	Requisitos de Usuários
 ### 4.1	Requisitos Funcionais (Histórias de Usuário)
