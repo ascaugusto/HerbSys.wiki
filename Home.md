@@ -115,7 +115,8 @@ Fuxos Alternativos
 O Distruibuidor(Usuáro) mantém o cliente e o produto. O Distruibuidor(Usuário) cadastra uma compra ou uma venda. O 
 Distruibuidor(Usuário) consulta uma compra ou uma venda e pode gerar relatório de compras ou de uma vendas em um determinado período. 
 ### 1.3  Modelagem Estrutural (Modelo Conceitual)
-![Alt text](https://github.com/ascaugusto/HerbSys/blob/master/ClassDiagram.jpg?raw=true "Modelo Conceitual")
+Diagrama de Classe(Model)  
+![Alt text](https://github.com/ascaugusto/HerbSys/blob/master/DiagramClasseModel.jpg?raw=true "Modelo Conceitual")
 ### 1.4  Modelagem Comportamental
 inserir principais diagramas comportamentais da análise (principalmente, estados)
 ### 1.5  Dicionário de Dados
