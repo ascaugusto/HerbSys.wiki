@@ -59,7 +59,10 @@ O sistema também deverá permitir que o seu usuário gere relatórios estatíst
 # Desenvolvimento do Sistema
 ## 1.    Análise de Sistemas:
 ### 1.1  Subsistemas
-![Alt text](https://github.com/ascaugusto/HerbSys/blob/master/Archtecture_Diagram.jpg?raw=true "Modelo Conceitual")
+O HerbSys contém apenas um SubSistema.
+
+![Alt text](https://github.com/ascaugusto/HerbSys/blob/master/SubSistema.jpg?raw=true "Modelo Conceitual")
+
 ### 1.2  Modelagem de Casos de uso 
 ![Alt text](https://github.com/ascaugusto/HerbSys/blob/master/useCase.jpg?raw=true "Modelo Conceitual")
 O Distruibuidor(Usuáro) mantém o cliente e o produto. O Distruibuidor(Usuário) cadastra uma compra ou uma venda. O Distruibuidor(Usuário) consulta uma compra ou uma venda e pode gerar relatório de compras ou de uma vendas em um determinado período. 
