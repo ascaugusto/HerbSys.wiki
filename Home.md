@@ -64,8 +64,56 @@ O HerbSys contém apenas um SubSistema.
 ![Alt text](https://github.com/ascaugusto/HerbSys/blob/master/SubSistema.jpg?raw=true "Modelo Conceitual")
 
 ### 1.2  Modelagem de Casos de uso 
+
+Nome
+Incluir Venda
+
+
+Descrição
+Inclui no sistema os dados de uma nova venda realizada
+
+
+Fluxo Básico
+1. O distribuidor seleciona a opção "Nova Venda"
+2. O sistema exibe o formulário para entrada dos dados da nova venda
+3. O distribuidor informa o nome do cliente
+4. Os produtos da venda são informados 
+	4.1 O distribuidor informa a lista de produtos da venda
+	4.2 Para cada produto da lista o distribuidor informa a quantidade daquele produto
+5. O distribuidor informa a data da venda
+6. O distribuidor pressiona o botão "Cadastrar Venda"
+7. Os dados são validados
+8. Uma mensagem é exibida informando que a venda foi cadastrada com sucesso
+9. O caso de uso é encerrado
+
+
+Fuxos Alternativos
+(A1) Alternativo ao passo 7 - Cliente não cadastrado
+1.a O sistema exibe uma mensagem informando que o usuário não está cadastrado
+1.b O caso de uso é encerrado
+
+(A2) Alternativo ao passo 7 - Produto não cadastrado
+2.a O sistema exibe uma mensagem informando que o usuário não está cadastrado
+2.b O sistema retorna ao passo 4.2
+
+(A3) Alternativo ao passo 7 - Data inválida
+3.a O sistema exibe uma mensagem informando que os data é invalida
+3.b O sistema retorna ao passo 5
+
+(A4) Alternativo ao passo 7 - Quantidade de produto inválida
+4.a O sistema exibe uma mensagem informando que para o produto selecionado não existe a quintidade informada em estoque
+4.b O sistema retorna ao passo 4.2
+
+(A5) Alternativo a qualquer passo - Cancelar inclusão de venda
+5.a O distribuidor clica no botão "Cancelar nova venda"
+5.b O sistema exibe uma mensagem para que o distribuidor confirme que a inclusão da venda deve ser cancelada ou não
+5.c O distribuidor clica na opção "sim"
+5.d O caso de uso é encerrado
+
 ![Alt text](https://github.com/ascaugusto/HerbSys/blob/master/useCase.jpg?raw=true "Modelo Conceitual")
-O Distruibuidor(Usuáro) mantém o cliente e o produto. O Distruibuidor(Usuário) cadastra uma compra ou uma venda. O Distruibuidor(Usuário) consulta uma compra ou uma venda e pode gerar relatório de compras ou de uma vendas em um determinado período. 
+
+O Distruibuidor(Usuáro) mantém o cliente e o produto. O Distruibuidor(Usuário) cadastra uma compra ou uma venda. O 
+Distruibuidor(Usuário) consulta uma compra ou uma venda e pode gerar relatório de compras ou de uma vendas em um determinado período. 
 ### 1.3  Modelagem Estrutural (Modelo Conceitual)
 ![Alt text](https://github.com/ascaugusto/HerbSys/blob/master/ClassDiagram.jpg?raw=true "Modelo Conceitual")
 ### 1.4  Modelagem Comportamental
