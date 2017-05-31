@@ -166,7 +166,9 @@ Diagrama de Arquitetura.
 
 ![Alt text](https://github.com/ascaugusto/HerbSys/blob/master/Archtecture_Diagram.jpg?raw=true "Modelo Conceitual")
 
-Foi aplicado o padrão MVC no HerbSys para que o código fonte do sistema fique bem organizado de maneira em que facilite manutenções futuras na camada de Interface com o Usuário sem comprometer os modelos de vice e versa. 
+O projeto será implementado utilizando a arquitetura MVC, uma forma de dividir a aplicação em 3 partes: Modelo, Visão e Controlador. 
+Existe um controlador de IU e um controla dor de 
+O usuário interage com a camada de visão(View) e os controlador de IU(FormController) é responsável por controlar os eventos de trocas de interfaces de usuário já o controlador de entradas(DataController) controla os eventos de entrada. Os controladores não tem conhecimento com a visão ele apenas tem uma "ligação" para que ele envie apenas o necessário dependendo do evento e fazendo ligação com o Modelo(Model). O modelo valida e aplica as regras de negócios e faz a persistência no Banco de Dados.
 
 ### 2.2. Projeto Detalhado
 #### 2.2.1.   Projeto da Lógica de Negócio
