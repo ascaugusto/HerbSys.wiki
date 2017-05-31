@@ -24,9 +24,12 @@ Pai do Wagner - Representante de Herbalife com uma quantidade razoável de clien
 
 ## 3	Minimundo 
 
-Um representante de vendas Herbalife deseja ter um sistema para gerenciar seu negócio. O sistema deve permitir que o seu usuário cadastre, visualize, altere e remova o seus clientes Herbalife no banco de dados. De seus Clientes cadastrados deseja-se saber: CPF/CNPJ(ID), nome, endereço(CEP,Rua,Bairro,Cidade) e telefone. 
+Um representante de vendas Herbalife deseja ter um sistema para gerenciar seu negócio. O sistema deve permitir que o seu usuário cadastre, visualize, altere e remova o seus clientes Herbalife no banco de dados. De seus Clientes cadastrados deseja-se saber: CPF/CNPJ(ID), nome, endereço(CEP,Rua,Bairro,Cidade) e telefone.
+ 
 O sistema também deverá permitir que o seu usuário cadastre, visualize, altere e remova o seus produtos Herbalife no banco de dados. De seus Produtos cadastrados deseja-se saber: Nome, valor de custo e valor de venda. 
+
 O sistema também deverá permitir que o seu usuário cadastre, visualize, altere e remova as vendas realizadas no banco de dados. De suas Vendas cadastradas deseja-se saber:Cliente, Produtos e Valor total.
+
 O sistema também deverá permitir que o seu usuário gere relatórios estatísticos referentes a venda e tenha opção de imprimi-los. Dos relatórios gerados deseja-se saber: Período, Clientes e Produtos.
 
 ## 4	Requisitos de Usuários
