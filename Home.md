@@ -68,7 +68,7 @@ O sistema também deverá permitir que o seu usuário gere relatórios estatíst
 # Desenvolvimento do Sistema
 ## 1.    Análise de Sistemas:
 ### 1.1  Subsistemas
-O HerbSys contém apenas um SubSistema que realiza o controle de seus clientes, produtos e vendas referentes ao Herbalife.
+O HerbSys contém o SubSistema ControleAcervo que é responsável por todo o CRUD de clientes, produtos e vendas e o ControleServiço que é responsável pelo serviço do sistema que é a geração de relatórios de vendas.
 
 ![Alt text](https://github.com/ascaugusto/HerbSys/blob/master/SubSistema.jpg?raw=true "Modelo Conceitual")
 
@@ -161,8 +161,8 @@ Foi utulizada a base de dados SQLite: Sistema requer uma pequena quantidade de d
 #### 2.1.2   Atributos de Qualidade e Táticas
  CATEGORIAS | RNF'S | TÁTICAS | 
 | --- | --- | --- |
-| Facilidade de Operação |RNF01, RNF03, RNF05| Prover ao usuário a capacidade de entrar com comandos que permitam operar o sistema de modo mais eficiente. Para tal, as interfaces do sistema devem permitir, sempre que possível, um design de entendimento rápido e direto para que o usuário já insira suas informações. | 
-
+| Facilidade de Operação |RNF02, RNF04, RNF06| Prover ao usuário a capacidade de entrar com comandos que permitam operar o sistema de modo mais eficiente. Para tal, as interfaces do sistema devem permitir, sempre que possível, um design de entendimento rápido e direto para que o usuário já insira suas informações. | 
+| Eficiência de Tempo|RNF03, RNF05, RNF07| Prover melhorias e otimização no código fonte para tal. |
 
 #### 2.1.3   Arquitetura de Software
 Diagrama de Arquitetura.
