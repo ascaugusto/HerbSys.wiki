@@ -38,7 +38,7 @@ O sistema também deverá permitir que o seu usuário gere relatórios estatíst
 ### 4.1	Requisitos Funcionais (Histórias de Usuário)
 
 | ID | Categoria | História de Usuário | Importância | MosCoW | Estimativa |
-| --- | --- | --- | --- | --- | --- |
+| --- | --- | ------------------------------ | --- | --- | --- |
 | RF01 | Cadastro de dados | EU, COMO  USUÁRIO DO HERBSYS, QUERO INSERIR/ALTERAR/REMOVER TODOS MEUS CLIENTES HERBALIFE, PARA QUE EU POSSA TER UM CONTROLE E O REGISTRO DOS MESMOS. |35| Must| 1 |
 | RF02 | Cadastro de dados | EU, COMO  USUÁRIO DO HERBSYS, QUERO INSERIR/ALTERAR/REMOVER TODOS MEUS PRODUTOS HERBALIFE, PARA QUE EU POSSA TER UM CONTROLE E O REGISTRO DOS MESMOS. | 35| Must | 2 |
 | RF03 | Cadastro de dados | EU, COMO  USUÁRIO DO HERBSYS, QUERO INSERIR/ALTERAR/REMOVER TODAS MINHAS VENDAS HERBALIFE, PARA QUE EU POSSA TER UM CONTROLE E O REGISTRO DOS MESMOS. | 35| Must | 3 |
