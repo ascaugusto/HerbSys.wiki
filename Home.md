@@ -46,22 +46,24 @@ O sistema também deverá permitir que o seu usuário gere relatórios estatíst
 
 
 ### 4.2	Requisitos Não Funcionais
-| ID | Categoria| Descrição |MosCoW |Histórias relacionadas |
-| --- | --- | --- | --- | --- |
-| RNF01 |Facilidade de Operação |A entrada de dados de cadastrar clientes pelo usuário deverá ser realizada em no máximo 30 segundos.| Must |RF01|
-| RNF02 | Eficiência de Tempo |O tempo de resposta de cadastrar um cliente dever ser de no máximo 2 segundos a partir da entrada correta de dados.| Should |RF01 e RF02|
-| RNF03 |Facilidade de Operação |A entrada de dados de cadastrar produtos pelo usuário deverá ser realizada em no máximo 30 segundos.| Must |RF01|
-| RNF04 | Eficiência de Tempo |O tempo de resposta de cadastrar um produto dever ser de no máximo 2 segundos a partir da entrada correta de dados.| Should |RF03 e RF04|
-| RNF05 |Facilidade de Operação |A entrada de dados de registro de uma venda pelo usuário deverá ser realizada em no máximo 60 segundos.| Must |RF01|
-| RNF06 | Eficiência de Tempo |O tempo de resposta de registro de uma venda dever ser de no máximo 2 segundos a partir da entrada correta de dados.| Should |RF05 e RF06|
+| ID | Descrição | MosCoW |Histórias relacionadas |
+| --- | --- | --- | --- |
+| RNF01 | Deve ser possível utilizar o sistema mesmo sem conexão com a internet.| Must| - |
+| RNF02 | A entrada de dados de cadastrar clientes pelo usuário deverá ser realizada em no máximo 30 segundos.|Must|RF01|
+| RNF03 | O tempo de resposta de cadastrar um cliente dever ser de no máximo 2 segundos a partir da entrada correta de dados.| Should |RF01 e RF02|
+| RNF04 |A entrada de dados de cadastrar produtos pelo usuário deverá ser realizada em no máximo 30 segundos.| Must |RF01|
+| RNF05 |O tempo de resposta de cadastrar um produto dever ser de no máximo 2 segundos a partir da entrada correta de dados.| Should |RF03 e RF04|
+| RNF06 |A entrada de dados de registro de uma venda pelo usuário deverá ser realizada em no máximo 60 segundos.| Must |RF01|
+| RNF07 |O tempo de resposta de registro de uma venda dever ser de no máximo 2 segundos a partir da entrada correta de dados.| Should |RF05 e RF06|
 
 ### 4.3	Regras de Negócio
 
-| ID | Descrição | MosCoW | Estimativa Planejada| Estimativa Real| Pronto?| Sprint|Histórias relacionadas |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| RN01 | O sistema deve inserir/alterar/remover os clientes na base de dados| Must |1|5|Sim|2|RF01|
-| RN02 | O sistema deve inserir/alterar/remover os produtos na base de dados| Must |1|5|Sim|2|RF02|
-| RN03 | O sistema deve inserir/alterar/remover as vendas na base de dados| Must |1|5|Sim|2|RF03|
+| ID | Descrição | MosCoW |Histórias relacionadas |
+| --- | --- | --- | --- |
+| RN01 | O sistema deve inserir/alterar/remover os clientes na base de dados| Must |RF01|
+| RN02 | O sistema deve inserir/alterar/remover os produtos na base de dados| Must |RF02|
+| RN03 | O sistema deve inserir/alterar/remover as vendas na base de dados| Must |RF03|
+| RN04 | O sistema deve gerar relatório de vendas na base de dados| Should |RF04|
 
 # Desenvolvimento do Sistema
 ## 1.    Análise de Sistemas:
