@@ -38,7 +38,7 @@ O sistema também deverá permitir que o seu usuário gere relatórios estatíst
 ### 4.1	Requisitos Funcionais (Histórias de Usuário)
 
 | ID | Categoria | História de Usuário | Importância | MosCoW | Estimativa |
-| --- | --- | ------------------------------ | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- |
 | RF01 | Cadastro de dados | EU, COMO  USUÁRIO DO HERBSYS, QUERO INSERIR/ALTERAR/REMOVER TODOS MEUS CLIENTES HERBALIFE, PARA QUE EU POSSA TER UM CONTROLE E O REGISTRO DOS MESMOS. |35| Must| 1 |
 | RF02 | Cadastro de dados | EU, COMO  USUÁRIO DO HERBSYS, QUERO INSERIR/ALTERAR/REMOVER TODOS MEUS PRODUTOS HERBALIFE, PARA QUE EU POSSA TER UM CONTROLE E O REGISTRO DOS MESMOS. | 35| Must | 2 |
 | RF03 | Cadastro de dados | EU, COMO  USUÁRIO DO HERBSYS, QUERO INSERIR/ALTERAR/REMOVER TODAS MINHAS VENDAS HERBALIFE, PARA QUE EU POSSA TER UM CONTROLE E O REGISTRO DOS MESMOS. | 35| Must | 3 |
@@ -48,12 +48,12 @@ O sistema também deverá permitir que o seu usuário gere relatórios estatíst
 ### 4.2	Requisitos Não Funcionais
 | ID | Categoria| Descrição |MosCoW | Estimativa Planejada | Estimativa Real|Pronto?| Sprint|Histórias relacionadas |
 | --- | --- | --- | --- | --- |--- |--- |--- |--- |
-| RNF01 |Facilidade de Operação |  A entrada de dados de cadastrar clientes pelo usuário deverá ser realizada em no máximo 30 segundos | Must | 2 | 5| Sim| 10|RF01|
-| RNF02 | Eficiência de Tempo | O tempo de resposta de cadastrar um cliente dever ser de no máximo 2 segundos a partir da entrada correta de dados | Should | 3 | ?| Não| -|RF01 e RF02|
-| RNF03 |Facilidade de Operação |  A entrada de dados de cadastrar produtos pelo usuário deverá ser realizada em no máximo 30 segundos | Must | 2 | 5| Não| 10|RF01|
-| RNF04 | Eficiência de Tempo | O tempo de resposta de cadastrar um produto dever ser de no máximo 2 segundos a partir da entrada correta de dados | Should | 3 | ?| Não| -|RF03 e RF04|
-| RNF05 |Facilidade de Operação |  A entrada de dados de registro de uma venda pelo usuário deverá ser realizada em no máximo 60 segundos | Must | 2 | 5| Não| 10|RF01|
-| RNF06 | Eficiência de Tempo | O tempo de resposta de registro de uma venda dever ser de no máximo 2 segundos a partir da entrada correta de dados | Should | 3 | ?| Não| -|RF05 e RF06|
+| RNF01 |Facilidade de Operação |A entrada de dados de cadastrar clientes pelo usuário deverá ser realizada em no máximo 30 segundos.| Must | 2 | 5| Sim| 10|RF01|
+| RNF02 | Eficiência de Tempo |O tempo de resposta de cadastrar um cliente dever ser de no máximo 2 segundos a partir da entrada correta de dados.| Should | 3 | ?| Não| -|RF01 e RF02|
+| RNF03 |Facilidade de Operação |A entrada de dados de cadastrar produtos pelo usuário deverá ser realizada em no máximo 30 segundos.| Must | 2 | 5| Não| 10|RF01|
+| RNF04 | Eficiência de Tempo |O tempo de resposta de cadastrar um produto dever ser de no máximo 2 segundos a partir da entrada correta de dados.| Should | 3 | ?| Não| -|RF03 e RF04|
+| RNF05 |Facilidade de Operação |A entrada de dados de registro de uma venda pelo usuário deverá ser realizada em no máximo 60 segundos.| Must | 2 | 5| Não| 10|RF01|
+| RNF06 | Eficiência de Tempo |O tempo de resposta de registro de uma venda dever ser de no máximo 2 segundos a partir da entrada correta de dados.| Should | 3 | ?| Não| -|RF05 e RF06|
 
 ### 4.3	Regras de Negócio
 
