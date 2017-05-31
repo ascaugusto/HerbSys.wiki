@@ -13,9 +13,11 @@ Trabalho desenvolvido durante as disciplinas de:
 #Gerência de Requisitos
 
 ## 1	Motivação e Propósito do Sistema 
+
 Trabalhando com a venda de produtos Herbalife com um número elevado de fluxos de entrada de saídas de produtos através das vendas realizadas o cliente tem a dificuldade de organizar todos seus clientes, produtos Herbalife e as vendas realizadas.
 Nosso produto consiste em oferecer a automação com cadastro e controle de seus clientes, produtos em que a Herbalife oferece e as vendas realizadas para seu controle financeiro. 
 Nosso produto pode ser expansível para possível geração de relatórios de vendas. Como por exemplo um relatório dos produtos mais vendidos em um determinado mês.
+O 
 
 
 ## 2	Personas
@@ -35,11 +37,13 @@ O sistema também deverá permitir que o seu usuário gere relatórios estatíst
 ## 4	Requisitos de Usuários
 ### 4.1	Requisitos Funcionais (Histórias de Usuário)
 
-| ID | Categoria| História de Usuário| Importância | MosCoW| Estimativa | Real| Pronto?| Sprint|
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| RF01 | Cadastro de dados |EU, COMO  USUÁRIO DO HERBSYS, QUERO INSERIR/ALTERAR/REMOVER TODOS MEUS CLIENTES HERBALIFE, PARA QUE EU POSSA TER UM CONTROLE E O REGISTRO DOS MESMOS. |35| Must| 3 | 3 | Sim | 1|
-| RF02 | Cadastro de dados |EU, COMO  USUÁRIO DO HERBSYS, QUERO INSERIR/ALTERAR/REMOVER TODOS MEUS PRODUTOS HERBALIFE, PARA QUE EU POSSA TER UM CONTROLE E O REGISTRO DOS MESMOS.| 35| Must | 3 |3| Não| 2|
-| RF03 | Cadastro de dados |EU, COMO  USUÁRIO DO HERBSYS, QUERO INSERIR/ALTERAR/REMOVER TODAS MINHAS VENDAS HERBALIFE, PARA QUE EU POSSA TER UM CONTROLE E O REGISTRO DOS MESMOS.| 35| Must | 3 |3| Não| 3|
+| ID | Categoria | História de Usuário | Importância | MosCoW | Estimativa |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RF01 | Cadastro de dados | EU, COMO  USUÁRIO DO HERBSYS, QUERO INSERIR/ALTERAR/REMOVER TODOS MEUS CLIENTES HERBALIFE, PARA QUE EU POSSA TER UM CONTROLE E O REGISTRO DOS MESMOS. |35| Must| 1 |
+| RF02 | Cadastro de dados | EU, COMO  USUÁRIO DO HERBSYS, QUERO INSERIR/ALTERAR/REMOVER TODOS MEUS PRODUTOS HERBALIFE, PARA QUE EU POSSA TER UM CONTROLE E O REGISTRO DOS MESMOS. | 35| Must | 2 |
+| RF03 | Cadastro de dados | EU, COMO  USUÁRIO DO HERBSYS, QUERO INSERIR/ALTERAR/REMOVER TODAS MINHAS VENDAS HERBALIFE, PARA QUE EU POSSA TER UM CONTROLE E O REGISTRO DOS MESMOS. | 35| Must | 3 |
+| RF04 | Cadastro de dados | EU, COMO  USUÁRIO DO HERBSYS, QUERO GERAR RELATÓRIO DE  MINHAS VENDAS HERBALIFE POR PERÍODO, PARA QUE EU POSSA TER UM LEVANTAMENTO DE MINHAS VENDAS. | 35| Should | 4 |
+
 
 ### 4.2	Requisitos Não Funcionais
 | ID | Categoria| Descrição |MosCoW | Estimativa Planejada | Estimativa Real|Pronto?| Sprint|Histórias relacionadas |
@@ -62,7 +66,7 @@ O sistema também deverá permitir que o seu usuário gere relatórios estatíst
 # Desenvolvimento do Sistema
 ## 1.    Análise de Sistemas:
 ### 1.1  Subsistemas
-O HerbSys contém apenas um SubSistema.
+O HerbSys contém apenas um SubSistema que realiza o controle de seus clientes, produtos e vendas referentes ao Herbalife.
 
 ![Alt text](https://github.com/ascaugusto/HerbSys/blob/master/SubSistema.jpg?raw=true "Modelo Conceitual")
 
@@ -90,7 +94,7 @@ Fluxo Básico
 9. O caso de uso é encerrado
 
 
-Fuxos Alternativos
+Fluxos Alternativos
 (A1) Alternativo ao passo 7 - Cliente não cadastrado
 1.a O sistema exibe uma mensagem informando que o usuário não está cadastrado
 1.b O caso de uso é encerrado
