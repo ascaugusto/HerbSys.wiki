@@ -207,9 +207,15 @@ Tela de Registro de Vendas:
 ![Alt text](https://github.com/ascaugusto/HerbSys/blob/master/TelaRegistrarVenda.jpg?raw=true "Modelo Conceitual")
 
 ##### Projeto da Interação Humana
-![Alt text](https://github.com/ascaugusto/HerbSys/blob/master/ClassDiagram.jpg?raw=true "Modelo Conceitual")
+Diagrama de Navegação:
+
+![Alt text](https://github.com/ascaugusto/HerbSys/blob/master/DiagramaNavegação.jpg?raw=true "Modelo Conceitual")
+
 #### 2.2.3.  Projeto da Persistência de Dados
-![Alt text](https://github.com/ascaugusto/HerbSys/blob/master/ClassDiagram.jpg?raw=true "Modelo Conceitual")
+
+Diagrama de Persistência:
+
+![Alt text](https://github.com/ascaugusto/HerbSys/blob/master/persistencia.jpg?raw=true "Modelo Conceitual")
 
 #### 2.4.   Padrões
 ##### Padrões Arquiteturais
