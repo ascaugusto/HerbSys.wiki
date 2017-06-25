@@ -176,16 +176,35 @@ O usuário interage com a camada de visão(View) e os controlador de IU(FormCont
 ![Alt text](https://github.com/ascaugusto/HerbSys/blob/master/ClassDiagram.jpg?raw=true "Modelo Conceitual")
 ##### Projeto da Aplicação
 ![Alt text](https://github.com/ascaugusto/HerbSys/blob/master/useCase.jpg?raw=true "Modelo Conceitual")
-*** Falta Diagrama de Sequência  ***
+
+####Diagrama de Sequência
+Registrar Venda:
+![Alt text](https://github.com/ascaugusto/HerbSys/blob/master/Sequencia.jpg?raw=true "Modelo Conceitual")
+
 #### 2.2.2.  Projeto da Interface com Usuário
 ##### Projeto da Visão
+Diagrama de Visão:
+![Alt text](https://github.com/ascaugusto/HerbSys/blob/master/DiagramaVisao.jpg?raw=true "Modelo Conceitual")
+
 Diagrama de Classes:
+
 ![Alt text](https://github.com/ascaugusto/HerbSys/blob/master/ClassDiagram.jpg?raw=true "Modelo Conceitual")
+
 Tela principal:
+
 ![Alt text](https://github.com/ascaugusto/HerbSys/blob/master/TelaPrincipal.jpg?raw=true "Modelo Conceitual")
+
 Tela de cadastro de clientes:
+
 ![Alt text](https://github.com/ascaugusto/HerbSys/blob/master/TelaCadastrarUsuario.jpg?raw=true "Modelo Conceitual")
 
+Tela de Cadastro de Produtos:
+
+![Alt text](https://github.com/ascaugusto/HerbSys/blob/master/FormCadastraProduto.jpg?raw=true "Modelo Conceitual")
+
+Tela de Registro de Vendas:
+
+![Alt text](https://github.com/ascaugusto/HerbSys/blob/master/TelaRegistrarVenda.jpg?raw=true "Modelo Conceitual")
 
 ##### Projeto da Interação Humana
 ![Alt text](https://github.com/ascaugusto/HerbSys/blob/master/ClassDiagram.jpg?raw=true "Modelo Conceitual")
