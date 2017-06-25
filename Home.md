@@ -224,33 +224,38 @@ O padrão foi utilizado para resolver o problema de organização e manutenção
 
 # Gestão de Configuração
 ## 1.    Metodologia
-descrever metodologias e políticas que serão usadas para realizar a gestão de configuração como, por exemplo, Gitflow, rastreabilidade de requisitos e mudanças. É necessário descrever em detalhes os procedimentos.
+1.1 Git
+Para controle de Versionamento do código foi utilizado o Git mais especificamento o GitHub, quem nunca ouviu falar ou utilizou segue o link para o seu "Hello World" tutorial https://guides.github.com/activities/hello-world/.
+O git permite que você trabalhe e desenvolva em equipe em qualquer máquina sem que altere ou atrapalhe suas versões anteriores assim permitindo que ao final a funcionalidade nova seja agregada ao sistema através de um merge.
+Você cria um repositório Master onde irá ficar a sua versão final e funcionando e cria branches que virá com o master clonado para que você possa fazer suas alterações ou adicionar funcionalidades novas.
+Após realizar o commit você da o comando git push e o git faz o merge das modificações.
+Ao trabalhar em outra máquina você da o comando git clone para clonar o repositório ou um git pull para atualizar a sua versão.
+
 ## 2.    Arquitetura
-descrever ferramentas e a integração dessas para a arquitetura. 
+Utilização do Git para versionamento como ferramenta central de controle de arquitetura.
+Utilizamos o Travis sincronizado com o Repositório do GitHub como ferramenta de teste e deploy.
+Utilizamos o Sonar para realizar o teste de qualidade de código.
+
 ## 3.    Integração Contínua e Delivery Contínua
-Descrever como será aplicado esses conceitos.
+Utilizamos um SCRUM para desenvolvimento e entrega de funcionalidades separadamente. 
+Cada entrega de funcionalidade seria um Sprint de desenvolvimento, teste e implementação.
 
 # Gestão de Projetos
 ## 1.    Project Model Canvas (PMC)
-Visão geral do projeto.
-## 2.    Cronograma macro de sprints 
-datas dos sprints.
-## 3.    Backlog de histórias de Usuário 
-lista de histórias de usuário categorizadas, priorizadas e com o esforço. A categorização deve utilizar a técnica MoSCoW. 
-Acompanhamento do projeto: o grupo deve apresentar histórico, por sprint,  do acompanhamento do projeto da seguinte forma:
-- Apresentando o Burndown do projeto.
-- Apresentando a velocidade do time.
-- Modificações do backlog.
-## 4.    Burn down dos sprints
-acompanhamento dos sprints. Cada Sprint deve ter uma seção descrevendo o que foi realizado e o planejado (por meio do  o gráfico e Burndown do Sprint).
-## 5.    Retrospectiva 
-Apresentar a retrospectiva da equipe do sprint realizado.
+
+Visão geral do projeto através do Modelo Canvas.
+
+![Alt text](https://github.com/ascaugusto/HerbSys/blob/master/CanvasHerbSys.jpg?raw=true "Modelo Conceitual")
+
 
 # Gerência de Qualidade
+
 ## 1.    Métricas de qualidade 
 Clareza do código, que consiste em um código bem feito utilizando de padrões que no nosso caso foi utilizado o MVC e clean code para que o código seja lido como uma prosa deixando clara a intenção do autor, mas cheia de abstrações e linhas de controle diretas.
+
 ## 2.    Classes de equivalência e particionamento de equivalência 
 defina as classes de equivalências para as métricas de qualidade. 
+
 ## 3.    Medição 
 Todas as funcionalidade (casos de uso) deverão ter implementação BDD através da utilização da linguagem Gherkin utilizada pelo Cucumber e Specflow.
 ## 4.    Testes
@@ -271,9 +276,25 @@ Semana 3
 Decidimos que iriamos implementar na linguagem C# pois Wagner tem uma experiencia pois trabalha com essa tecnologia e a mesma é semelhante a Java linguagem em que o Augusto também tem experiencia. Começamos a desenvolver o crude e pensar nas regras de negócio do sistema.
 
 Semana 4
-Começamos a desenvolver o cadastro de clientes...
-
+Começamos a desenvolver o cadastro de clientes. Desenvolvemos as telas e a relação da tela de cadastro de cliente com a Tela principal.
 
 Semana 5
+Implementamos o banco de dados que no caso foi o SQLite pois nos atendeu perfeitamente. Conseguimos inserir clientes na base de dados.
 
 Semana 6 
+Criamos os TDDs situações de entradas permitidas para o cadastro de cliente. CPF/CNPJ preenchidos, Validação de CEP.
+
+Semana 7
+Tentamos implementar o SPECFLOW de teste TDD porém não conseguimos rodar. Apenas fizemos as situações de validação.
+
+Semana 8 
+Começamos a implementar o sonar para medir a qualidade do código. Implementamos o Travis para conseguir rodar o Sonar.
+
+Semana 9 
+Tentamos implementar o sonar... Não conseguimos pois não conseguimos fazer o travis funcionar. Porém o travis está sincronizado com o repositório do GitHub.
+
+Semana 9 
+Implementação das telas de cadastrar produto e registrar vendas.
+Implementado relacionamento entre as telas.
+
+Semana 10 
